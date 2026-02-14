@@ -1,0 +1,36 @@
+﻿Analyzing ecommerce_app...                                      
+
+warning - Unused import: 'routes/app_routes.dart' - lib\app\app.dart:5:8 - unused_import
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\common\themes\app_decorations.dart:1:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:16:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:19:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:24:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:44:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:52:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:71:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_decorations.dart:77:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:10:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:20:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:30:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:40:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:46:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\themes\app_shadows.dart:56:27 - deprecated_member_use
+   info - Dangling library doc comment - lib\common\themes\themes.dart:1:1 - dangling_library_doc_comments
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\widgets\badges\badge_widgets.dart:26:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\common\widgets\carousels\product_image_carousel.dart:85:44 - deprecated_member_use
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\common\widgets\display\section_header.dart:27:9 - use_null_aware_elements
+   info - Dangling library doc comment - lib\common\widgets\widgets.dart:1:1 - dangling_library_doc_comments
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\cart\widgets\cart_summary_bar.dart:24:33 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\home\widgets\flash_sale_section.dart:74:41 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\widgets\flash_sale_section.dart:88:41 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\home\widgets\home_categories.dart:68:41 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\widgets\home_delivery_badges.dart:72:44 - deprecated_member_use
+   info - An uninitialized variable should have an explicit type annotation - lib\features\products\bloc\products_bloc.dart:96:18 - prefer_typing_uninitialized_variables
+   info - Unnecessary use of multiple underscores - lib\features\products\ui\product_list_screen.dart:125:24 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\ui\product_search_screen.dart:234:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\widgets\detail_image_gallery.dart:56:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\widgets\detail_image_gallery.dart:78:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\widgets\detail_review_card.dart:30:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\widgets\product_filter_sheet.dart:92:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\products\widgets\product_filter_sheet.dart:120:42 - deprecated_member_use
+
